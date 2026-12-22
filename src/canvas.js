@@ -95,6 +95,7 @@ export function createSurface({ paper, layer, onChange }) {
 
   return {
     state,
+    isDrawing: () => active !== null,
     load(id, rows, footer, strokes) { key = id; active = null; page = { rows, footer }; ink = createInk(strokes); fit(); },
     undo() { if (ink.undo()) { redraw(); onChange(key, ink.strokes, false); } },
     redo() { if (ink.redo()) { redraw(); onChange(key, ink.strokes, false); } },

@@ -6,6 +6,7 @@ import { makeBackup, parseBackup, STORES } from './core/backup.js';
 import { createSurface } from './canvas.js';
 import { pngFile, pdfFile, shareOrDownload } from './export.js';
 import { speak, stop } from './speech.js';
+import { pullToRefresh } from './refresh.js';
 
 const $ = s => document.querySelector(s);
 const el = (tag, props = {}, ...children) => {
@@ -281,4 +282,19 @@ $('#add-form').onsubmit = async e => {
 $('#install-hint').hidden = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
 navigator.storage?.persist?.();
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
-show('library');
+pullToRefresh({
+  containers: [$('#library'), $('#vocab'), $('.scroller')],
+  indicator: $('#pull'),
+  // 필기 중이거나, 손가락 쓰기 중이거나, 입력 중인 내용이 있으면 새로고침하지 않는다.
+  blocked: () => surface.isDrawing() || surface.state.finger || !!document.querySelector('dialog[open]') ||
+    [...$('#add-form').elements].some(f => f.value),
+  async beforeReload() {
+    await saving;
+    sessionStorage.setItem('view', document.querySelector('.view:not([hidden])').id);
+  },
+});
+
+// 새로고침한 경우에는 보던 화면으로 돌아간다.
+const lastView = sessionStorage.getItem('view');
+sessionStorage.removeItem('view');
+show(lastView || 'library');

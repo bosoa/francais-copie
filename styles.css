@@ -49,6 +49,7 @@ dialog { width: min(420px, 90vw); border: 1px solid var(--line); border-radius: 
 dialog::backdrop { background: #0005; }
 menu { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 8px; padding: 0; margin: 8px 0 0; }
 menu .last { order: 1; }
+#pull { position: fixed; left: 50%; top: calc(env(safe-area-inset-top) + 64px); transform: translateX(-50%); padding: 8px 16px; border-radius: 20px; background: #fff; color: var(--ink); box-shadow: 0 2px 10px #0003; z-index: 5; pointer-events: none; }
 #toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); padding: 10px 16px; border-radius: 10px; background: #222; color: #fff; z-index: 5; }
 @media (max-width: 900px) {
   /* 패널에 가려지는 아래쪽까지 스크롤할 수 있게 한다. */
