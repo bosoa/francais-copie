@@ -63,8 +63,9 @@ async function renderLibrary() {
   const written = new Set(pages.filter(p => p.strokes.length).map(p => p.id));
   const keys = days.map(d => d.id);
   $('#stats').textContent = `연속 ${streak(keys)}일 · 필사한 날 ${keys.length}일 · 필사한 쪽 ${written.size}`;
-  $('#texts').replaceChildren(...texts.map(t => {
-    const total = paginate(t.body, '').length;
+  let group = '';
+  $('#texts').replaceChildren(...texts.flatMap(t => {
+    const total = paginate(t.body, '', t.wrap).length;
     let done = 0;
     for (let i = 0; i < total; i++) if (written.has(pageId(t.id, i))) done++;
     const open = el('button', { className: 'card' },
@@ -79,7 +80,11 @@ async function renderLibrary() {
       remove.onclick = () => removeText(t, total);
       li.append(remove);
     }
-    return li;
+    // 같은 작품의 장면·노래는 제목 아래에 묶는다.
+    const heading = t.group && t.group !== group
+      ? [el('li', { className: 'group' }, el('h2', { textContent: t.group, lang: 'fr' }))] : [];
+    group = t.group || '';
+    return [...heading, li];
   }));
 }
 
@@ -96,7 +101,7 @@ async function removeText(text, total) {
 async function openText(id, index) {
   const texts = await allTexts();
   const text = texts.find(t => t.id === id) || texts[0];
-  const pages = paginate(text.body, text.translation);
+  const pages = paginate(text.body, text.translation, text.wrap);
   const saved = Number(localStorage.getItem(`page:${text.id}`)) || 0;
   current = { text, pages, index: Math.min(index ?? saved, pages.length - 1) };
   localStorage.setItem('last', text.id);

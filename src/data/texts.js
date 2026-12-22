@@ -200,4 +200,242 @@ translation: `까마귀 선생, 나무 위에 앉아,
 뒤늦게야 다시는 속지 않으리라 맹세했네.`,
 glossary: { corbeau: '까마귀', renard: '여우', 'perché': '(높은 곳에) 앉은', 'alléché': '(냄새에) 끌린', ramage: '새의 노랫소리', 'phénix': '불사조', proie: '먹이', flatteur: '아첨꾼', 'dépens': '비용 (aux dépens de: ~에게 기대어)' },
 },
+{
+id: 'b-cyrano-1', group: 'Cyrano de Bergerac', wrap: 64, title: "장면 · La tirade du nez", author: 'Edmond Rostand',
+body: `Ah ! non ! c’est un peu court, jeune homme !
+On pouvait dire… Oh ! Dieu !… bien des choses en somme…
+En variant le ton, — par exemple, tenez :
+Agressif : « Moi, monsieur, si j’avais un tel nez,
+Il faudrait sur-le-champ que je me l’amputasse ! »
+Amical : « Mais il doit tremper dans votre tasse !
+Pour boire, faites-vous fabriquer un hanap ! »
+Descriptif : « C’est un roc !… c’est un pic !… c’est un cap !
+Que dis-je, c’est un cap ?… C’est une péninsule ! »
+Curieux : « De quoi sert cette oblongue capsule ?
+D’écritoire, monsieur, ou de boîte à ciseaux ? »
+Gracieux : « Aimez-vous à ce point les oiseaux
+Que paternellement vous vous préoccupâtes
+De tendre ce perchoir à leurs petites pattes ? »
+Truculent : « Çà, monsieur, lorsque vous pétunez,
+La vapeur du tabac vous sort-elle du nez
+Sans qu’un voisin ne crie au feu de cheminée ? »
+Prévenant : « Gardez-vous, votre tête entraînée
+Par ce poids, de tomber en avant sur le sol ! »
+Tendre : « Faites-lui faire un petit parasol
+De peur que sa couleur au soleil ne se fane ! »
+Pédant : « L’animal seul, monsieur, qu’Aristophane
+Appelle Hippocampelephantocamélos
+Dut avoir sous le front tant de chair sur tant d’os ! »
+Cavalier : « Quoi, l’ami, ce croc est à la mode ?
+Pour pendre son chapeau, c’est vraiment très commode ! »
+Emphatique : « Aucun vent ne peut, nez magistral,
+T’enrhumer tout entier, excepté le mistral ! »
+Dramatique : « C’est la Mer Rouge quand il saigne ! »
+Admiratif : « Pour un parfumeur, quelle enseigne ! »
+Lyrique : « Est-ce une conque, êtes-vous un triton ? »
+Naïf : « Ce monument, quand le visite-t-on ? »
+Respectueux : « Souffrez, monsieur, qu’on vous salue,
+C’est là ce qui s’appelle avoir pignon sur rue ! »
+Campagnard : « Hé, ardé ! C’est-y un nez ? Nanain !
+C’est queuqu’navet géant ou ben queuqu’melon nain ! »
+Militaire : « Pointez contre cavalerie ! »
+Pratique : « Voulez-vous le mettre en loterie ?
+Assurément, monsieur, ce sera le gros lot ! »
+Enfin parodiant Pyrame en un sanglot :
+« Le voilà donc ce nez qui des traits de son maître
+A détruit l’harmonie ! Il en rougit, le traître ! »`,
+translation: `아! 아니지! 그건 좀 짧소, 젊은이!
+말할 수 있었을 텐데… 오! 맙소사!… 요컨대 얼마든지…
+어조를 바꿔 가며 — 자, 예를 들면 이렇게:
+공격적으로: “선생, 내 코가 그 모양이라면,
+당장 잘라 내 버려야겠소!”
+다정하게: “그 코는 찻잔에 잠기겠군요!
+마실 때는 큰 술잔을 맞추시오!”
+묘사하듯: “이건 바위다!… 봉우리다!… 곶이다!
+곶이라니 무슨 말? 이건 반도다!”
+호기심 있게: “이 길쭉한 통은 어디에 쓰나요?
+필기구함입니까, 선생, 아니면 가위 상자입니까?”
+우아하게: “새를 그토록 사랑하시어
+아버지처럼 마음을 쓰셔서
+그 작은 발이 앉을 횃대를 내미셨군요?”
+거칠게: “이보시오, 선생, 담배를 피울 때
+연기가 코로 나오면
+이웃이 굴뚝에 불났다 소리치지 않소?”
+친절하게: “조심하시오, 머리가 그 무게에 끌려
+앞으로 땅에 고꾸라지지 않도록!”
+상냥하게: “작은 양산을 하나 만들어 주시오,
+햇볕에 빛깔이 바래지 않도록!”
+현학적으로: “선생, 아리스토파네스가
+히포캄펠레판토카멜로스라 부른 짐승만이
+이마 밑에 그 많은 뼈와 살을 지녔을 것이오!”
+호탕하게: “이봐 친구, 그 갈고리가 유행인가?
+모자 걸기에 정말 편하겠군!”
+과장되게: “장엄한 코여, 어떤 바람도
+그대를 통째로 감기 들게 못 하리, 미스트랄만 빼고!”
+극적으로: “피가 흐르면 홍해가 되겠구나!”
+감탄하며: “향수 장수에겐 더없는 간판이로다!”
+서정적으로: “그것은 소라고둥인가, 그대는 트리톤인가?”
+순진하게: “이 기념물은 언제 관람할 수 있나요?”
+공손하게: “선생, 인사드리게 해 주십시오,
+이것이야말로 번듯한 집 한 채를 가졌다 할 만하오!”
+시골 말투로: “워메! 저게 코여? 아니여!
+엄청 큰 순무 아니면 난쟁이 참외여!”
+군대식으로: “기병을 향해 조준!”
+실용적으로: “그걸 경품으로 내놓지 않겠소?
+분명, 선생, 일등 상품이 될 것이오!”
+끝으로 피라무스를 흉내 내어 흐느끼며:
+“바로 이 코가 주인의 용모에서
+조화를 깨뜨렸구나! 배신자가 얼굴을 붉히네!”`,
+glossary: {"péninsule": "반도", "hanap": "큰 술잔", "roc": "바위", "cap": "곶", "perchoir": "횃대", "pétunez": "담배를 피우다 (pétuner, 옛말)", "mistral": "미스트랄 (남프랑스의 북풍)", "enseigne": "간판", "conque": "소라고둥", "traître": "배신자"},
+},
+{
+id: 'b-cyrano-2', group: 'Cyrano de Bergerac', wrap: 64, title: "노래 · Ballade du duel", author: 'Edmond Rostand',
+body: `Je jette avec grâce mon feutre,
+Je fais lentement l’abandon
+Du grand manteau qui me calfeutre,
+Et je tire mon espadon ;
+Élégant comme Céladon,
+Agile comme Scaramouche,
+Je vous préviens, cher Myrmidon,
+Qu’à la fin de l’envoi, je touche !
+Vous auriez bien dû rester neutre ;
+Où vais-je vous larder, dindon ?…
+Dans le flanc, sous votre maheutre ?…
+Au cœur, sous votre bleu cordon ?…
+— Les coquilles tintent, ding-don !
+Ma pointe voltige : une mouche !
+Décidément… c’est au bedon,
+Qu’à la fin de l’envoi, je touche.
+Il me manque une rime en eutre…
+Vous rompez, plus blanc qu’amidon ?
+C’est pour me fournir le mot pleutre !
+— Tac ! je pare la pointe dont
+Vous espériez me faire don, —
+J’ouvre la ligne, — je la bouche…
+Tiens bien ta broche, Laridon !
+À la fin de l’envoi, je touche.
+Prince, demande à Dieu pardon !
+Je quarte du pied, j’escarmouche,
+Je coupe, je feinte… Hé ! là, donc !
+À la fin de l’envoi, je touche.`,
+translation: `우아하게 펠트 모자를 벗어 던지고,
+천천히 벗어 내려놓네,
+몸을 감싼 커다란 망토를,
+그리고 나의 검을 뽑아 드네.
+셀라동처럼 우아하게,
+스카라무슈처럼 날렵하게,
+친애하는 미르미돈, 미리 알리노니,
+결구의 끝에서 그대를 찌르리라!
+그대는 가만히 있는 편이 나았을 것을.
+칠면조여, 어디에 꼬챙이를 꽂아 줄까?…
+옆구리에, 소매 장식 아래?…
+심장에, 그 푸른 띠 아래?…
+— 칼 손잡이가 울리네, 딩동!
+내 칼끝은 춤추네, 파리처럼!
+정했다… 바로 그 뱃구레다,
+결구의 끝에서 내가 찌를 곳은.
+‘외트르’로 끝나는 운이 하나 모자라는데…
+풀 먹인 것보다 하얘져서 물러서나?
+‘겁쟁이’라는 말을 내게 주려는 게로군!
+— 탁! 그대의 칼끝을 받아넘기네,
+내게 선사하려던 그것을, —
+길을 열었다가 — 다시 막고…
+꼬챙이를 잘 잡게, 라리동!
+결구의 끝에서 나는 찌르네.
+왕자여, 신께 용서를 빌라!
+발을 옮기며 가볍게 겨루고,
+베고, 속이는 척하다가… 자! 받아라!
+결구의 끝에서 나는 찌르네.`,
+glossary: {"feutre": "펠트 모자", "calfeutre": "감싸다 (calfeutrer)", "espadon": "큰 검", "envoi": "발라드의 결구", "larder": "꿰찌르다", "pleutre": "겁쟁이", "broche": "꼬챙이", "escarmouche": "가볍게 겨루다"},
+},
+{
+id: 'b-cyrano-3', group: 'Cyrano de Bergerac', wrap: 64, title: "노래 · Les cadets de Gascogne", author: 'Edmond Rostand',
+body: `Ce sont les cadets de Gascogne
+De Carbon de Castel-Jaloux ;
+Bretteurs et menteurs sans vergogne,
+Ce sont les cadets de Gascogne !
+Parlant blason, lambel, bastogne,
+Tous plus nobles que des filous,
+Ce sont les cadets de Gascogne
+De Carbon de Castel-Jaloux :
+Œil d’aigle, jambe de cigogne,
+Moustache de chat, dents de loups,
+Fendant la canaille qui grogne,
+Œil d’aigle, jambe de cigogne,
+Ils vont, — coiffés d’un vieux vigogne
+Dont la plume cache les trous ! —
+Œil d’aigle, jambe de cigogne,
+Moustache de chat, dents de loups !
+Perce-Bedaine et Casse-Trogne
+Sont leurs sobriquets les plus doux ;
+De gloire, leur âme est ivrogne !
+Perce-Bedaine et Casse-Trogne,
+Dans tous les endroits où l’on cogne
+Ils se donnent des rendez-vous…
+Perce-Bedaine et Casse-Trogne
+Sont leurs sobriquets les plus doux !
+Voici les cadets de Gascogne
+Qui font cocus tous les jaloux !
+Ô femme, adorable carogne,
+Voici les cadets de Gascogne !
+Que le vieil époux se renfrogne :
+Sonnez, clairons ! chantez, coucous !
+Voici les cadets de Gascogne
+Qui font cocus tous les jaloux !`,
+translation: `이들은 가스코뉴의 청년 대원들,
+카르봉 드 카스텔잘루의 부하들.
+부끄럼 없는 칼잡이에 허풍선이,
+이들은 가스코뉴의 청년 대원들!
+가문의 문장을 떠벌리며,
+소매치기보다 고귀하신 몸들,
+이들은 가스코뉴의 청년 대원들,
+카르봉 드 카스텔잘루의 부하들:
+독수리의 눈, 황새의 다리,
+고양이 수염, 늑대의 이빨,
+으르렁대는 무리를 헤치며,
+독수리의 눈, 황새의 다리,
+그들은 가네, — 낡은 비쿠냐 모자를 쓰고
+깃털로 구멍을 가린 채! —
+독수리의 눈, 황새의 다리,
+고양이 수염, 늑대의 이빨!
+‘배 뚫는 놈’과 ‘낯짝 부수는 놈’은
+그들의 가장 순한 별명.
+영광에 그들의 영혼은 취했네!
+‘배 뚫는 놈’과 ‘낯짝 부수는 놈’,
+치고받는 곳이라면 어디든
+서로 만나기로 약속하네…
+‘배 뚫는 놈’과 ‘낯짝 부수는 놈’은
+그들의 가장 순한 별명!
+여기 가스코뉴의 청년 대원들,
+질투하는 남편들을 오쟁이 지우네!
+오 여인이여, 사랑스러운 말괄량이,
+여기 가스코뉴의 청년 대원들!
+늙은 남편은 얼굴을 찌푸리라지:
+울려라, 나팔! 노래하라, 뻐꾸기!
+여기 가스코뉴의 청년 대원들,
+질투하는 남편들을 오쟁이 지우네!`,
+glossary: {"cadets": "청년 대원, 막내 (cadet)", "bretteurs": "칼싸움꾼 (bretteur)", "vergogne": "부끄러움", "cigogne": "황새", "canaille": "무뢰배", "sobriquets": "별명 (sobriquet)", "ivrogne": "술꾼, 취한", "clairons": "나팔 (clairon)", "coucous": "뻐꾸기 (coucou)"},
+},
+{
+id: 'b-cyrano-4', group: 'Cyrano de Bergerac', wrap: 64, title: "장면 · Le baiser au balcon", author: 'Edmond Rostand',
+body: `Un baiser, mais à tout prendre, qu’est-ce ?
+Un serment fait d’un peu plus près, une promesse
+Plus précise, un aveu qui veut se confirmer,
+Un point rose qu’on met sur l’i du verbe aimer ;
+C’est un secret qui prend la bouche pour oreille,
+Un instant d’infini qui fait un bruit d’abeille,
+Une communion ayant un goût de fleur,
+Une façon d’un peu se respirer le cœur,
+Et d’un peu se goûter, au bord des lèvres, l’âme !`,
+translation: `키스란, 따지고 보면 무엇이오?
+조금 더 가까이에서 하는 맹세,
+더 분명한 약속, 확인받고 싶은 고백,
+‘사랑하다’라는 동사의 i 위에 찍는 장밋빛 점,
+입을 귀로 삼는 비밀,
+꿀벌 소리를 내는 영원의 한순간,
+꽃 맛이 나는 영성체,
+서로의 마음을 조금 들이마시는 방법,
+그리고 입술 가에서 영혼을 조금 맛보는 것!`,
+glossary: {"baiser": "입맞춤", "serment": "맹세", "aveu": "고백", "abeille": "꿀벌", "communion": "영성체, 교감", "goûter": "맛보다"},
+},
 ];

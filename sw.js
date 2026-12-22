@@ -1,5 +1,5 @@
 // 파일을 바꾸면 VERSION을 올려야 설치된 앱이 갱신된다.
-const VERSION = 'copie-v1';
+const VERSION = 'copie-v2';
 const ASSETS = [
   './', 'index.html', 'styles.css', 'manifest.webmanifest',
   'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png',

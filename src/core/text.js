@@ -25,10 +25,11 @@ export function wrapLine(line, max = MAX_CHARS) {
 
 const lines = s => normalize(s || '').split(/\r?\n/).filter(l => l.trim());
 
-export function paginate(body, translation) {
+// max: 글마다 줄 길이를 달리할 때 사용. 이미 필기한 글의 값은 바꾸지 않는다.
+export function paginate(body, translation, max = MAX_CHARS) {
   const tr = lines(translation);
   const rows = lines(body).flatMap((line, i) =>
-    wrapLine(line).map((text, j) => ({ text, translation: j === 0 ? (tr[i] || '').trim() : '' })));
+    wrapLine(line, max).map((text, j) => ({ text, translation: j === 0 ? (tr[i] || '').trim() : '' })));
   const pages = [];
   for (let i = 0; i < rows.length; i += ROWS_PER_PAGE) pages.push(rows.slice(i, i + ROWS_PER_PAGE));
   return pages;
