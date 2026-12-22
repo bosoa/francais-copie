@@ -1,0 +1,6 @@
+{
+  "name": "francais-copie",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test", "start": "node serve.js" }
+}

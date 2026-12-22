@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>프랑스어 필사</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="필사">
+<meta name="theme-color" content="#1f2a5c">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>Copie <small>프랑스어 필사</small></h1>
+  <nav>
+    <button data-view="library">서재</button>
+    <button data-view="writer">필사</button>
+    <button data-view="vocab">단어장</button>
+  </nav>
+</header>
+
+<main id="library" class="view">
+  <p id="stats" class="stats"></p>
+  <p class="hint" id="install-hint" hidden>Safari의 공유 버튼 → ‘홈 화면에 추가’ 후, 홈 화면 앱에서 필사를 시작하세요. Safari 탭과 홈 화면 앱은 저장 공간이 다를 수 있습니다.</p>
+  <ul id="texts" class="cards"></ul>
+  <details>
+    <summary>내 글 추가하기</summary>
+    <form id="add-form">
+      <input name="title" placeholder="제목" required>
+      <input name="author" placeholder="작가 (선택)">
+      <textarea name="body" rows="6" placeholder="프랑스어 원문을 붙여넣으세요" required lang="fr" spellcheck="false"></textarea>
+      <textarea name="translation" rows="4" placeholder="번역 (선택) — 원문과 같은 줄 순서로 입력"></textarea>
+      <button type="submit">추가</button>
+    </form>
+  </details>
+  <section class="backup">
+    <h2>백업</h2>
+    <button id="backup">백업 파일 만들기</button>
+    <label class="button">백업 복원<input id="restore" type="file" accept=".json,application/json" hidden></label>
+  </section>
+</main>
+
+<main id="writer" class="view" hidden>
+  <div class="toolbar">
+    <button id="tool-pen" aria-pressed="true">펜</button>
+    <button id="tool-eraser" aria-pressed="false">지우개</button>
+    <select id="width" aria-label="펜 굵기"><option value="2">가늘게</option><option value="3" selected>보통</option><option value="5">굵게</option></select>
+    <input id="color" type="color" value="#1f2a5c" aria-label="펜 색">
+    <button id="undo">되돌리기</button>
+    <button id="redo">다시</button>
+    <button id="finger" aria-pressed="false">손가락 쓰기</button>
+    <span class="spacer"></span>
+    <button id="prev" aria-label="이전 쪽">‹</button>
+    <span id="page-label"></span>
+    <button id="next" aria-label="다음 쪽">›</button>
+    <button id="export">내보내기</button>
+    <button id="toggle-side" aria-pressed="false">듣기·번역</button>
+  </div>
+  <div class="workspace">
+    <div class="scroller">
+      <div class="page">
+        <canvas id="paper"></canvas>
+        <canvas id="ink" aria-label="필기 영역"></canvas>
+      </div>
+    </div>
+    <aside id="side" hidden>
+      <div class="side-controls">
+        <button id="play-page">이 쪽 듣기</button>
+        <button id="stop">정지</button>
+        <select id="rate" aria-label="읽기 속도"><option value="0.6">느리게</option><option value="0.85" selected>보통</option><option value="1">빠르게</option></select>
+        <label><input type="checkbox" id="show-tr" checked> 번역</label>
+      </div>
+      <p class="hint">단어를 누르면 단어장에 저장할 수 있습니다.</p>
+      <ol id="sentences"></ol>
+    </aside>
+  </div>
+</main>
+
+<main id="vocab" class="view" hidden>
+  <ul id="words" class="cards"></ul>
+</main>
+
+<dialog id="word-dialog">
+  <form method="dialog">
+    <h3 id="word-title" lang="fr"></h3>
+    <input id="word-meaning" placeholder="뜻" autocomplete="off">
+    <menu>
+      <button value="save" class="last">저장</button>
+      <button value="delete" id="word-delete">삭제</button>
+      <button value="cancel">취소</button>
+    </menu>
+  </form>
+</dialog>
+
+<dialog id="export-dialog">
+  <form method="dialog">
+    <h3>내보내기</h3>
+    <p id="export-status"></p>
+    <menu>
+      <button type="button" id="share-png" disabled>이 쪽 PNG</button>
+      <button type="button" id="share-pdf" disabled>전체 PDF</button>
+      <button value="cancel">닫기</button>
+    </menu>
+  </form>
+</dialog>
+
+<dialog id="confirm-dialog">
+  <form method="dialog">
+    <p id="confirm-text"></p>
+    <menu><button value="cancel">취소</button><button value="ok">삭제</button></menu>
+  </form>
+</dialog>
+
+<div id="toast" role="status" hidden></div>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>
